@@ -1,4 +1,4 @@
-# Hi, I'm Erick 👋
+# Hi, I'm Aross 👋
 
 ## About Me
 - 💻 Software Developer
